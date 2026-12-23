@@ -1,5 +1,5 @@
-<p align="center"> <img width="100" height="100" alt="tumblr_c9daa22c72a790af945b21291cfd0038_e4be6145_100" src="https://github.com/user-attachments/assets/e889573a-36bf-40a1-8dd8-bacbde7eeb06" />
-<img width="100" height="100" alt="tumblr_0c6bfbff1e80f136597306085890000b_3a74bc47_100" src="https://github.com/user-attachments/assets/780d5809-22c0-4c98-afdb-e08a44323abe" />
+<p align="center"><img width="400" height="89" alt="tumblr_953a72cca3e980228e4209430794d4f0_37285c1e_400" src="https://github.com/user-attachments/assets/74179145-8c9b-4fb0-bfc6-93c821417ef5" />
+
 
 
 
