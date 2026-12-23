@@ -2,7 +2,4 @@
 
 
 
-
-
-<p align="center"><a href="https://hits.sh/github.com/Lily2love/"><img alt="Hits" src="https://hits.sh/github.com/Lily2love.svg?label=Cakes&color=5fafe9&labelColor=e6eeff"/></a>
-
+<p align="center"><a href="https://hits.sh/github.com/Lily2love/"><img alt="Hits" src="https://hits.sh/github.com/Lily2love.svg?label=Cake&color=1baedb&labelColor=ecf4ff"/></a>
