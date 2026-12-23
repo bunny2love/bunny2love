@@ -1,11 +1,8 @@
-<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=200&size=16&duration=4500&pause=900&color=E55BFF&center=true&width=456&height=45&lines=%22Do+you+like+music%2C+Biograft%3F%22;...;%22Darn.%22" alt="Typing SVG" /></a>
+<p align="center"> <img width="100" height="100" alt="tumblr_c9daa22c72a790af945b21291cfd0038_e4be6145_100" src="https://github.com/user-attachments/assets/e889573a-36bf-40a1-8dd8-bacbde7eeb06" />
+<img width="100" height="100" alt="tumblr_0c6bfbff1e80f136597306085890000b_3a74bc47_100" src="https://github.com/user-attachments/assets/780d5809-22c0-4c98-afdb-e08a44323abe" />
 
-<p align="center">
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31npuiqr6qjvrqjmrz5o3eeyjlea&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31npuiqr6qjvrqjmrz5o3eeyjlea&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=f57ac2&bar_color_cover=false">
-  </a>
-</p>
 
-<p align="center"><a href="https://hits.sh/github.com/Lily2love/"><img alt="Hits" src="https://hits.sh/github.com/Lily2love.svg?label=star&color=9f26b4&labelColor=534a52"/></a>
 
+
+<p align="center"><a href="https://hits.sh/github.com/Lily2love/"><img alt="Hits" src="https://hits.sh/github.com/Lily2love.svg?label=Cakes&color=5fafe9&labelColor=e6eeff"/></a>
 
